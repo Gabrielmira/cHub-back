@@ -21,6 +21,7 @@ public class Comment {
     @JoinColumn(name = "combo_id")
     private Combo combo;
 
+
     // 🔹 Construtores
     public Comment() {}
 

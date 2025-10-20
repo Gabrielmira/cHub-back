@@ -31,12 +31,13 @@ public class Combo {
     private User user;
 
     @OneToMany(mappedBy = "combo", cascade = CascadeType.ALL, orphanRemoval = true)
+    @com.fasterxml.jackson.annotation.JsonIgnore
     private List<Comment> comments = new ArrayList<>();
 
     @OneToMany(mappedBy = "combo", cascade = CascadeType.ALL, orphanRemoval = true)
+    @com.fasterxml.jackson.annotation.JsonIgnore
     private List<Favorite> favorites = new ArrayList<>();
 
-    // 🔹 Construtores
     public Combo() {}
 
     public Combo(String game, String characterName, String title, String description, String buttonsSequence, String difficulty, Integer damage) {

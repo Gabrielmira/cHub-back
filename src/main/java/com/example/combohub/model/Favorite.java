@@ -20,6 +20,7 @@ public class Favorite {
     @JoinColumn(name = "combo_id")
     private Combo combo;
 
+
     // 🔹 Construtores
     public Favorite() {}
 
